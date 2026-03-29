@@ -1,0 +1,20 @@
+.profile-page { padding: 2rem 1.5rem 4rem; max-width: 1280px; margin: 0 auto; }
+.profile-page__title { font-family: 'Cinzel', serif; font-size: 2rem; color: var(--deep-maroon); margin-bottom: 2rem; letter-spacing: 0.06em; }
+.profile-layout { display: grid; grid-template-columns: 280px 1fr; gap: 2rem; align-items: start; }
+
+.profile-card { background: var(--deep-maroon); padding: 2.5rem 2rem; text-align: center; border: 1px solid var(--gold-dark); color: var(--ivory); }
+.profile-avatar { width: 80px; height: 80px; border-radius: 50%; background: var(--gold); color: var(--deep-maroon); font-family: 'Cinzel', serif; font-size: 2rem; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; border: 3px solid var(--gold-dark); }
+.profile-card h3 { font-family: 'Cinzel', serif; font-size: 1.1rem; color: var(--gold-light); margin-bottom: 0.4rem; }
+.profile-card p { color: rgba(245,230,200,0.6); font-size: 0.9rem; font-style: italic; }
+.profile-admin-badge { display: inline-block; margin-top: 0.75rem; padding: 4px 14px; background: var(--gold); color: var(--deep-maroon); font-family: 'Cinzel', serif; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.profile-meta { border-top: 1px solid rgba(201,168,76,0.2); margin-top: 1.5rem; padding-top: 1.5rem; }
+.profile-meta div { display: flex; flex-direction: column; gap: 2px; }
+.profile-meta span { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(245,230,200,0.4); font-family: 'Cinzel', serif; }
+.profile-meta strong { color: var(--gold-light); font-size: 0.95rem; }
+
+.profile-form-card { background: #fff; border: 1px solid var(--border-color); padding: 2rem; }
+.profile-form-card h3 { font-family: 'Cinzel', serif; font-size: 0.9rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--deep-maroon); margin-bottom: 1.75rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color); }
+.profile-form-divider { font-family: 'Cinzel', serif; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-dark); margin: 1.5rem 0 1rem; border-top: 1px solid var(--border-color); padding-top: 1rem; }
+.profile-form-divider span { color: #bbb; font-weight: 400; letter-spacing: 0; text-transform: none; font-family: 'EB Garamond', serif; font-size: 0.85rem; }
+
+@media (max-width: 700px) { .profile-layout { grid-template-columns: 1fr; } }

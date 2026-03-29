@@ -1,0 +1,96 @@
+.footer {
+  background: var(--deep-maroon);
+  color: var(--ivory);
+  margin-top: 5rem;
+}
+
+.footer__ornament {
+  display: flex;
+  align-items: center;
+  padding: 0 3rem;
+  gap: 1rem;
+}
+.footer__ornament span { color: var(--gold); font-size: 0.8rem; }
+.footer__ornament-line { flex: 1; height: 1px; background: linear-gradient(to right, transparent, var(--gold), transparent); }
+
+.footer__main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.4fr;
+  gap: 3rem;
+}
+
+.footer__logo {
+  font-family: 'Cinzel', serif;
+  font-size: 1.3rem;
+  color: var(--gold);
+  margin-bottom: 1rem;
+  letter-spacing: 0.05em;
+}
+.footer__brand p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  color: var(--ivory-dark);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+.footer__socials { display: flex; gap: 12px; font-size: 1.2rem; }
+.footer__socials a { transition: transform 0.2s; display: inline-block; }
+.footer__socials a:hover { transform: scale(1.2); }
+
+.footer__col h4 {
+  font-family: 'Cinzel', serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.25rem;
+}
+.footer__col ul { list-style: none; }
+.footer__col ul li { margin-bottom: 0.6rem; }
+.footer__col ul li a,
+.footer__col address p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  color: var(--ivory-dark);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer__col ul li a:hover { color: var(--gold); }
+.footer__col address { font-style: normal; }
+.footer__col address p { margin-bottom: 0.5rem; }
+
+.footer__payments {
+  display: flex;
+  gap: 12px;
+  margin-top: 1.25rem;
+  font-size: 1.5rem;
+}
+
+.footer__bottom {
+  border-top: 1px solid rgba(201, 168, 76, 0.2);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.footer__bottom p {
+  font-family: 'EB Garamond', serif;
+  font-size: 0.88rem;
+  color: rgba(245, 230, 200, 0.6);
+}
+
+@media (max-width: 900px) {
+  .footer__main { grid-template-columns: 1fr 1fr; }
+  .footer__brand { grid-column: 1 / -1; }
+}
+@media (max-width: 500px) {
+  .footer__main { grid-template-columns: 1fr; }
+  .footer__bottom { flex-direction: column; text-align: center; }
+}
